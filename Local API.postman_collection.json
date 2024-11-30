@@ -1,0 +1,73 @@
+{
+	"info": {
+		"_postman_id": "e139ec22-e886-4bb2-8a2e-e98ab8876ebe",
+		"name": "Local API",
+		"schema": "https://schema.getpostman.com/json/collection/v2.0.0/collection.json",
+		"_exporter_id": "6733122",
+		"_collection_link": "https://lively-shuttle-974234.postman.co/workspace/API-Testing~d1eaff26-a810-4fe5-92be-09924f374a81/collection/6733122-e139ec22-e886-4bb2-8a2e-e98ab8876ebe?action=share&source=collection_link&creator=6733122"
+	},
+	"item": [
+		{
+			"name": "Get Gift Card Api",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "cs_ee0259074bde553ce2008e6e0cd3994f99da77d5",
+						"username": "ck_ad713bc399f8d63da81a3583057b3e7b3d0899d4"
+					}
+				},
+				"method": "GET",
+				"header": [],
+				"url": "https://etesting.space/wp-json/wc-pimwick/v1/pw-gift-cards"
+			},
+			"response": []
+		},
+		{
+			"name": "Update Gift card",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "cs_ee0259074bde553ce2008e6e0cd3994f99da77d5",
+						"username": "ck_ad713bc399f8d63da81a3583057b3e7b3d0899d4"
+					}
+				},
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"meta_data\": [\r\n        {\r\n            \"key\": \"balance\",\r\n            \"value\": \"401\"\r\n        }\r\n    ]\r\n}  "
+				},
+				"url": "https://etesting.space/wp-json/wc-pimwick/v1/pw-gift-cards/552"
+			},
+			"response": []
+		},
+		{
+			"name": "Get Gift card balance",
+			"request": {
+				"auth": {
+					"type": "basic",
+					"basic": {
+						"password": "cs_ee0259074bde553ce2008e6e0cd3994f99da77d5",
+						"username": "ck_ad713bc399f8d63da81a3583057b3e7b3d0899d4"
+					}
+				},
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "card_no",
+							"value": "VPMG-ZNLT-A4F5-CRPK",
+							"type": "text"
+						}
+					]
+				},
+				"url": "http://localhost/redeem-customer/public/validateGiftCard"
+			},
+			"response": []
+		}
+	]
+}
